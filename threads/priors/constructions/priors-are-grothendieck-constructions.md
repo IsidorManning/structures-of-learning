@@ -11,7 +11,7 @@ This is directly related to [priors-as-triples-of-specification-representations]
 ## Structural priors
 Let $\mathcal{C}$ be a locally small category, called our *base category*. We define a prior as a triple $\Pi=(\mathcal{S},X,Y)$ where $X,Y:\mathcal{S}\rightarrow{}\mathcal{C}$ are functors and $\mathcal{S}$ is a small category.
 
-A morphism $(F,a,b):\Pi_{1}\rightarrow{}\Pi_{2}$ consists of a functor $F:\mathcal{S}_{1}\rightarrow{}\mathcal{S}_{2}$ and natural transformations $a:X_{1}\Rightarrow{}X_{2} F$ and $b:Y_{2} F\Rightarrow{}Y_{1}$.
+A morphism $(F,a,b):\Pi_{1}\rightarrow{}\Pi_{2}$ consists of a functor $F:\mathcal{S}_{1}\rightarrow{}\mathcal{S}_{2}$ and natural transformations $a:X_{1}\Rightarrow{}X_{2}F$ and $b:Y_{2}F\Rightarrow{}Y_{1}$.
 
 We get a canonical category of priors whose objects are priors $\Pi$ over a fixed base $\mathcal{C}$, and whose morphisms are these prior morphisms. Composition $\Pi_{1}\xrightarrow{(F,a,b)}\Pi_{2}\xrightarrow{(G,c,d)}\Pi_{3}$ is given by:
 
@@ -70,7 +70,7 @@ Fix a specification $\mathcal{S}$, and consider the functor category $[\mathcal{
 
 
 ```math
-K(\mathcal{S})=[\mathcal{S},\mathcal{C}]\times[\mathcal{S},\mathcal{C}]^{\text{op}},\quad K(F)=(-\circ{} F,-\circ{} F).
+K(\mathcal{S})=[\mathcal{S},\mathcal{C}]\times[\mathcal{S},\mathcal{C}]^{\text{op}},\quad K(F)=(-\circ{}F,-\circ{}F).
 ```
 
 
@@ -79,18 +79,18 @@ To see this. Let's investigate both what the objects and morphisms of $\int K$ a
 
 Let $\Pi_{1}=(\mathcal{S}_{1},X_{1},Y_{1})$, $\Pi_{2}=(\mathcal{S}_{2},X_{2},Y_{2})$, and $F:\mathcal{S}_{1}\rightarrow{}\mathcal{S}_{2}$. The objects in $\int K$ are pairs $\binom{\mathcal{S}}{z}$, where $z\in{}K(\mathcal{S})$, which is (by the universal property of the categorical product) equivalent to specifying a pairing $(X,Y)$, where $X\in{}[\mathcal{S},\mathcal{C}]$ and $Y\in{}[\mathcal{S},\mathcal{C}]$, and so we clearly see that an object in $\int K$ is isomorphic to a triple $(\mathcal{S},X,Y)$. 
 
-Next, we consider a morphism in $\int K$, which is again a pair $\binom{F}{F'}$, where $F:\mathcal{S}_{1}\rightarrow{}\mathcal{S}_{2}$ and $F':z_{1}\rightarrow{}K(F)(z_{2})$, for $z_{1}\in{}K(\mathcal{S}_{1})$, $z_{2}\in{}K(\mathcal{S}_{2})$. Using the universal property once again, this is equivalent to a mapping $F':(X_{1},Y_{1})\rightarrow{}K(F)((X_{2},Y_{2}))$. Unpacking this using the definition of $K$, we get that a morphism in $\int K$ consists of $F$ and a single morphism $F':(X_{1},Y_{1})\rightarrow{}(X_{2} F,Y_{2} F)$ in $K(\mathcal{S}_{1})$. To recover the adapters, compute the hom-set in which $F'$ lives:
+Next, we consider a morphism in $\int K$, which is again a pair $\binom{F}{F'}$, where $F:\mathcal{S}_{1}\rightarrow{}\mathcal{S}_{2}$ and $F':z_{1}\rightarrow{}K(F)(z_{2})$, for $z_{1}\in{}K(\mathcal{S}_{1})$, $z_{2}\in{}K(\mathcal{S}_{2})$. Using the universal property once again, this is equivalent to a mapping $F':(X_{1},Y_{1})\rightarrow{}K(F)((X_{2},Y_{2}))$. Unpacking this using the definition of $K$, we get that a morphism in $\int K$ consists of $F$ and a single morphism $F':(X_{1},Y_{1})\rightarrow{}(X_{2}F,Y_{2}F)$ in $K(\mathcal{S}_{1})$. To recover the adapters, compute the hom-set in which $F'$ lives:
 
 
 ```math
 \begin{align}
-K(\mathcal{S}_{1})((X_{1},Y_{1}),(X_{2} F,Y_{2} F))&= [\mathcal{S}_{1},\mathcal{C}](X_{1},X_{2} F)\times[\mathcal{S}_{1},\mathcal{C}]^{\text{op}}(Y_{1},Y_{2} F) \\
-&=\text{Nat}(X_{1},X_{2} F)\times\text{Nat}(Y_{2} F,Y_{1}).
+K(\mathcal{S}_{1})((X_{1},Y_{1}),(X_{2}F,Y_{2}F))&= [\mathcal{S}_{1},\mathcal{C}](X_{1},X_{2}F)\times[\mathcal{S}_{1},\mathcal{C}]^{\text{op}}(Y_{1},Y_{2}F) \\
+&=\text{Nat}(X_{1},X_{2}F)\times\text{Nat}(Y_{2}F,Y_{1}).
 \end{align}
 ```
 
 
-Hence, $F'$ encodes both an input adapter $a:X_{1}\Rightarrow{}X_{2} F$ and an output adapter $b:Y_{2} F\Rightarrow{}Y_{1}$, precisely the prior morphism we described.
+Hence, $F'$ encodes both an input adapter $a:X_{1}\Rightarrow{}X_{2}F$ and an output adapter $b:Y_{2}F\Rightarrow{}Y_{1}$, precisely the prior morphism we described.
 
 Technically, the isomorphism $J:\int K\cong{}\mathbf{Prior}(\mathcal{C})$ that we are using is explicitly described by:
 
@@ -100,7 +100,7 @@ J(\mathcal{S},(X,Y))=(\mathcal{S},X,Y),\quad J(F,(a,b^{\text{op}}))=(F,a,b),
 ```
 
 
-where $b^{\text{op}}:Y_{1}\rightarrow{}Y_{2} F$ denotes the morphism in the opposite category corresponding to $b:Y_{2} F\rightarrow{}Y_{1}$. The inverse $J^{-1}$ would put the parentheses back and instead interpret $b$ as a morphism in the opposite category. 
+where $b^{\text{op}}:Y_{1}\rightarrow{}Y_{2}F$ denotes the morphism in the opposite category corresponding to $b:Y_{2}F\rightarrow{}Y_{1}$. The inverse $J^{-1}$ would put the parentheses back and instead interpret $b$ as a morphism in the opposite category. 
 
 Furthermore, $J$ is an isomorphism of categories, rather than merely bijections on objects and morphisms. We can verify this by showing that $J$ satisfies functoriality, and so we will retrieve the identity and composition of prior morphisms we defined. Take a second prior morphism $(G,c,d):\Pi_{2}\rightarrow{}\Pi_{3}$. The assignments defining $J$ can be verified to preserve identities and composition by the definitions of composition in the Grothendieck construction and in $\mathbf{Prior}(\mathcal C)$. Thus, $J$ is a functor:
 
@@ -130,7 +130,7 @@ The category $\mathbf{El}(\mathcal{H})$ consists of:
   Unpacking this in a bit more detail,
 
   ```math
-  \mathbf{El}(\mathcal{H})((\Pi_{1},h_{1}),(\Pi_{2},h_{2}))=\{(F,a,b):\Pi_{1}\rightarrow{}\Pi_{2}\mid{}h_{1}=b\circ{}(h_{2} F)\circ{}a\}.
+  \mathbf{El}(\mathcal{H})((\Pi_{1},h_{1}),(\Pi_{2},h_{2}))=\{(F,a,b):\Pi_{1}\rightarrow{}\Pi_{2}\mid{}h_{1}=b\circ{}(h_{2}F)\circ{}a\}.
   ```
 
   
