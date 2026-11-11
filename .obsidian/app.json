@@ -1,0 +1,31 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "./_assets",
+  "newLinkFormat": "relative",
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showLineNumber": false,
+  "pdfExportSettings": {
+    "includeName": false,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "propertiesInDocument": "source",
+  "showUnsupportedFiles": true,
+  "newFileLocation": "current",
+  "userIgnoreFilters": [
+    "**/.venv/**",
+    "**/.lake/**",
+    "**/__pycache__/**",
+    "**/.git/**",
+    "**/node_modules/**",
+    "**/data/**",
+    "**/datasets/**",
+    "**/checkpoints/**",
+    "**/wandb/**",
+    "**/runs/**"
+  ]
+}

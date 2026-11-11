@@ -1,0 +1,1324 @@
+{
+  "workspaces": {
+    "writing": {
+      "main": {
+        "id": "6a42c2544f7a5f13",
+        "type": "split",
+        "children": [
+          {
+            "id": "92e063270a2f28cb",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "cf81bebc636f3951",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Mathematical Writings/Mathematical Reflections/SGD.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "SGD"
+                }
+              },
+              {
+                "id": "227a6e824f6cf155",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Research Reflections/Epistemological Sonder.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "Epistemological Sonder"
+                }
+              },
+              {
+                "id": "00eb824439402bd5",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Mathematical Writings/Mathematical Reflections/100 axiom objects.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "100 axiom objects"
+                }
+              },
+              {
+                "id": "05a5dab26ab854af",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Artificial Intelligence/AI and Existential Threat.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "AI and Existential Threat"
+                }
+              },
+              {
+                "id": "11493d12a23a17be",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Artificial Intelligence/AI and human collaboration in understanding and thought.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "AI and human collaboration in understanding and thought"
+                }
+              },
+              {
+                "id": "88e025f963b91c6a",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Artificial Intelligence/Doomtech Philosophy.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "pinned": true,
+                  "icon": "lucide-file",
+                  "title": "Doomtech Philosophy"
+                }
+              },
+              {
+                "id": "d0f6bd1fa45ec602",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "08_Writings/Personal Reflections/Philosophy of parents and growing up.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Philosophy of parents and growing up"
+                }
+              },
+              {
+                "id": "79dfd232f753dfac",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "01_Personal/My Curiosity/Mitt Livs Månader.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Mitt Livs Månader"
+                }
+              }
+            ],
+            "currentTab": 7
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c83f5712192c0964",
+        "type": "split",
+        "children": [
+          {
+            "id": "d4f866a537cc4a49",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "620fc525601ba057",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "a206e73d8fbb8486",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "fd86b708ebfd431d",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300
+      },
+      "right": {
+        "id": "feedec3b2071fb1c",
+        "type": "split",
+        "children": [
+          {
+            "id": "5593293a2d66f1ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c7f5fc9c4088c36",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "01_Personal/Daily/2026-06-05.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks for 2026-06-05"
+                }
+              },
+              {
+                "id": "9ebd774b10de28e9",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "7890ab895e0ee821",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "54090d26ee1cb0a1",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "638c40942a3ddc7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "obsidian42-brat:BRAT": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "periodic-notes:Open today": false
+        }
+      },
+      "active": "79dfd232f753dfac",
+      "mtime": "2026-10-31T00:01:43+01:00"
+    },
+    "math": {
+      "main": {
+        "id": "6a42c2544f7a5f13",
+        "type": "split",
+        "children": [
+          {
+            "id": "92e063270a2f28cb",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "1959fe221952954e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Linear Algebra/Foundations/Vector Space Axioms.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Vector Space Axioms"
+                }
+              },
+              {
+                "id": "e609c504ab92d08b",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Linear Algebra/Foundations/Vector Space Properties.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Vector Space Properties"
+                }
+              },
+              {
+                "id": "a3874968a9e5a863",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Linear Algebra/Euclidean Geometry/Affine Spaces.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Affine Spaces"
+                }
+              },
+              {
+                "id": "fe72748f8df29583",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Category Theory/Canonical Categories/R-Mod.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "R-Mod"
+                }
+              },
+              {
+                "id": "5be150a600bd0467",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Generalized Algebraic Structures/Module Theory/Module Properties.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Module Properties"
+                }
+              },
+              {
+                "id": "a4bad86f47ea90ac",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Generalized Algebraic Structures/Module Theory/Module Homomorphisms.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Module Homomorphisms"
+                }
+              },
+              {
+                "id": "cf251aa93dbaa546",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Representation Theory/Group Representation/Group Actions.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Group Actions"
+                }
+              },
+              {
+                "id": "0f4af11770d18888",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Algebra/Category Theory/Abelian Constructions/Ab.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Ab"
+                }
+              },
+              {
+                "id": "32a9b15c30e106a0",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02_Research/Directions/Science of Deep Learning/Archive/Archived Concepts/Questions and Answers.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Questions and Answers"
+                }
+              }
+            ],
+            "currentTab": 2
+          },
+          {
+            "id": "b411defedc0bb48e",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "b5f4e392a15d8bfc",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "02_Research/Books/Algebra/Aluffi_2009_Algebra_0/aluffi_2009_algebra_0.pdf",
+                    "page": 4,
+                    "left": -6,
+                    "top": 182,
+                    "zoom": 2.527027027027027
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "aluffi_2009_algebra_0"
+                }
+              },
+              {
+                "id": "fd708a20cb38054e",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "02_Research/Books/Geometry/Vakil_2024_Rising_Sea/vakil_2024_rising_sea.pdf",
+                    "page": 54,
+                    "left": -265,
+                    "top": 590,
+                    "zoom": 1.008578431372549
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "vakil_2024_rising_sea"
+                }
+              },
+              {
+                "id": "ee5b4c1ef9acebcc",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "02_Research/Literature/leinster-2011-informal-introduction/leinster-2011-informal-introduction.pdf",
+                    "page": 1,
+                    "left": -44,
+                    "top": 792,
+                    "zoom": 1.6495098039215685
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "leinster-2011-informal-introduction"
+                }
+              },
+              {
+                "id": "84b37b3bf54828d1",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "02_Research/Literature/Fritz_2019_Markov_Categories/fritz_2019_markov_categories.pdf",
+                    "page": 1,
+                    "left": -265,
+                    "top": 792,
+                    "zoom": 1.008578431372549
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "fritz_2019_markov_categories"
+                }
+              },
+              {
+                "id": "2233f5c7b6881117",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "02_Research/Books/Algebra/Riehl_2014_CT_Context/riehl_2014_context.pdf",
+                    "page": 24,
+                    "left": -20,
+                    "top": 683,
+                    "zoom": 0.7990196078431373
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "riehl_2014_context"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c83f5712192c0964",
+        "type": "split",
+        "children": [
+          {
+            "id": "d4f866a537cc4a49",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "620fc525601ba057",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "a206e73d8fbb8486",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "fd86b708ebfd431d",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300
+      },
+      "right": {
+        "id": "feedec3b2071fb1c",
+        "type": "split",
+        "children": [
+          {
+            "id": "5593293a2d66f1ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c7f5fc9c4088c36",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "04_Concepts/Mathematics/Analysis/Real Analysis/Real Limits/Euler's Constant.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "9ebd774b10de28e9",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "7890ab895e0ee821",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "54090d26ee1cb0a1",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "638c40942a3ddc7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "obsidian42-brat:BRAT": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "periodic-notes:Open today": false
+        }
+      },
+      "active": "a3874968a9e5a863",
+      "mtime": "2026-11-07T13:51:48+01:00"
+    },
+    "konstade": {
+      "main": {
+        "id": "6a42c2544f7a5f13",
+        "type": "split",
+        "children": [
+          {
+            "id": "92e063270a2f28cb",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "b871b8db568ac63f",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "06_Konstade/Works/Works.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Works"
+                }
+              },
+              {
+                "id": "2ba41d07efc077ad",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "06_Konstade/Raw/Fragments/Archive/When I’m scared.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "When I’m scared"
+                }
+              },
+              {
+                "id": "93b81b5ecb43bdda",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "01_Personal/Personal Journal/2023.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "2023"
+                }
+              }
+            ],
+            "currentTab": 2
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c83f5712192c0964",
+        "type": "split",
+        "children": [
+          {
+            "id": "d4f866a537cc4a49",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "620fc525601ba057",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "a206e73d8fbb8486",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "fd86b708ebfd431d",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300
+      },
+      "right": {
+        "id": "feedec3b2071fb1c",
+        "type": "split",
+        "children": [
+          {
+            "id": "5593293a2d66f1ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c7f5fc9c4088c36",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "02_Research/Programs/structures-of-learning/threads/priors/questions/prior-architecture-relations.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "9ebd774b10de28e9",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "7890ab895e0ee821",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "54090d26ee1cb0a1",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "638c40942a3ddc7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "obsidian42-brat:BRAT": false,
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "periodic-notes:Open today": false
+        }
+      },
+      "active": "93b81b5ecb43bdda",
+      "mtime": "2026-09-16T16:08:07+02:00"
+    },
+    "temp": {
+      "main": {
+        "id": "6a42c2544f7a5f13",
+        "type": "split",
+        "children": [
+          {
+            "id": "494cbc5efd4d3db8",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "5dc9d751c78d021a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "02_Research/Directions/Directions.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Directions"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c83f5712192c0964",
+        "type": "split",
+        "children": [
+          {
+            "id": "d4f866a537cc4a49",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "620fc525601ba057",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "a206e73d8fbb8486",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "fd86b708ebfd431d",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 371.04155349731445
+      },
+      "right": {
+        "id": "feedec3b2071fb1c",
+        "type": "split",
+        "children": [
+          {
+            "id": "5593293a2d66f1ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c7f5fc9c4088c36",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "02_Research/Literature/graph neural network model/graph neural network model.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "9ebd774b10de28e9",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "7890ab895e0ee821",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "54090d26ee1cb0a1",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "638c40942a3ddc7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "periodic-notes:Open today": false,
+          "obsidian42-brat:BRAT": false
+        }
+      },
+      "active": "5dc9d751c78d021a",
+      "mtime": "2026-11-06T23:29:13+01:00"
+    },
+    "Research": {
+      "main": {
+        "id": "6a42c2544f7a5f13",
+        "type": "split",
+        "children": [
+          {
+            "id": "494cbc5efd4d3db8",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "5dc9d751c78d021a",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "04_Concepts/Computer Science/Operating Systems/questions temp.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "questions temp"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical"
+      },
+      "left": {
+        "id": "c83f5712192c0964",
+        "type": "split",
+        "children": [
+          {
+            "id": "d4f866a537cc4a49",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "620fc525601ba057",
+                "type": "leaf",
+                "state": {
+                  "type": "file-explorer",
+                  "state": {
+                    "sortOrder": "alphabetical",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-folder-closed",
+                  "title": "Files"
+                }
+              },
+              {
+                "id": "a206e73d8fbb8486",
+                "type": "leaf",
+                "state": {
+                  "type": "search",
+                  "state": {
+                    "query": "",
+                    "matchingCase": false,
+                    "explainSearch": false,
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical"
+                  },
+                  "icon": "lucide-search",
+                  "title": "Search"
+                }
+              },
+              {
+                "id": "fd86b708ebfd431d",
+                "type": "leaf",
+                "state": {
+                  "type": "bookmarks",
+                  "state": {},
+                  "icon": "lucide-bookmark",
+                  "title": "Bookmarks"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 371.04155349731445
+      },
+      "right": {
+        "id": "feedec3b2071fb1c",
+        "type": "split",
+        "children": [
+          {
+            "id": "5593293a2d66f1ac",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "6c7f5fc9c4088c36",
+                "type": "leaf",
+                "state": {
+                  "type": "backlink",
+                  "state": {
+                    "file": "02_Research/Literature/graph neural network model/graph neural network model.md",
+                    "collapseAll": false,
+                    "extraContext": false,
+                    "sortOrder": "alphabetical",
+                    "showSearch": false,
+                    "searchQuery": "",
+                    "backlinkCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-coming-in",
+                  "title": "Backlinks"
+                }
+              },
+              {
+                "id": "9ebd774b10de28e9",
+                "type": "leaf",
+                "state": {
+                  "type": "outgoing-link",
+                  "state": {
+                    "linksCollapsed": false,
+                    "unlinkedCollapsed": true
+                  },
+                  "icon": "links-going-out",
+                  "title": "Outgoing links"
+                }
+              },
+              {
+                "id": "7890ab895e0ee821",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "54090d26ee1cb0a1",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              },
+              {
+                "id": "638c40942a3ddc7d",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300,
+        "collapsed": true
+      },
+      "left-ribbon": {
+        "hiddenItems": {
+          "switcher:Open quick switcher": false,
+          "graph:Open graph view": false,
+          "canvas:Create new canvas": false,
+          "daily-notes:Open today's daily note": false,
+          "templates:Insert template": false,
+          "command-palette:Open command palette": false,
+          "workspaces:Manage workspace layouts": false,
+          "bases:Create new base": false,
+          "templater-obsidian:Templater": false,
+          "obsidian-excalidraw-plugin:New drawing": false,
+          "pdf-plus:PDF++: Toggle auto-copy": false,
+          "pdf-plus:PDF++: Toggle auto-focus": false,
+          "pdf-plus:PDF++: Toggle auto-paste": false,
+          "obsidian42-brat:BRAT": false,
+          "periodic-notes:Open today": false
+        }
+      },
+      "active": "5dc9d751c78d021a",
+      "mtime": "2026-11-09T14:07:54+01:00"
+    }
+  },
+  "active": "Research"
+}
