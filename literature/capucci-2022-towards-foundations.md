@@ -33,7 +33,13 @@ The abstraction they use is parameterized optics, which describe bidirectional c
 
 ## Relevancy to the research
 The part about deep learning is relevant. The compositional derivation of backpropagation is useful, where the backward pass composes in precisely the way optics are designed to compose. This allows reverse differentiation to be expressed functorially:
-$$R:\mathcal{C}\rightarrow{}\mathbf{Lens}_{A}(\mathcal{C}).$$
+
+
+```math
+R:\mathcal{C}\rightarrow{}\mathbf{Lens}_{A}(\mathcal{C}).
+```
+
+
 Applying the para construction then gives a compositional account of gradient-based learning. This shift from gradient descent as a numerical algorithm to gradient descent as one instance of a broader family of compositional feedback mechanisms produces some new questions:
 - Which properties remain true when the underlying category changes?
 - Can two different learning implementations be shown to preserve the same abstract behavior.

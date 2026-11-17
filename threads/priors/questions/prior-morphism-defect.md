@@ -13,7 +13,13 @@ _No relations recorded yet._
 
 ## Question
 What happens if we run a direct experimental test where we measure a structural defect:
-$$D(p,u,x)=\lVert Y_{1}(u)\Psi_{s}(p,x)-\Psi_{t}(p,X_{1}(u)x)\rVert,$$
+
+
+```math
+D(p,u,x)=\lVert Y_{1}(u)\Psi_{s}(p,x)-\Psi_{t}(p,X_{1}(u)x)\rVert,
+```
+
+
 for an arrow $u:s\rightarrow{}t$ in $\mathcal{S}_{1}$, and given some $(\mathcal{S}_{1},X_{1},Y_{1})\rightarrow{}(\mathcal{S}_{2},X_{2},Y_{2})$.
 
 ## Updates and answers
