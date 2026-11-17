@@ -432,7 +432,9 @@ def render_markdown(index: RepositoryIndex, path: PurePosixPath) -> tuple[str, l
         )
         output_lines.append(rendered_line)
 
-    rendered_body = render_display_math("".join(output_lines))
+    # Normalize EOF before adding math-fence spacing: source notes without a
+    # final newline must render identically to main's newline-normalized copies.
+    rendered_body = render_display_math(clean_markdown("".join(output_lines)))
     rendered = clean_markdown(frontmatter + rendered_body)
     return rendered, diagnostics
 

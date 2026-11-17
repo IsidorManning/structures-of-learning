@@ -158,6 +158,17 @@ class ExportNotesTests(unittest.TestCase):
                 self.assertIn(prefix + "```math\n" + prefix + "y\n" + prefix + "```", rendered)
                 self.assertEqual(rendered, render_display_math(rendered))
 
+    def test_display_math_at_eof_renders_equally_with_or_without_final_newline(self) -> None:
+        for expression in ["$$x^2$$", "$$\\begin{align}\nx &= y\n\\end{align}$$", r"\[x^2\]"]:
+            with self.subTest(expression=expression):
+                content = "---\nid: math-eof\n---\n\n" + expression
+                self.add("note.md", content)
+                export_repository(self.repo, self.output)
+                without_newline = (self.output / "note.md").read_text()
+                self.add("note.md", content + "\n")
+                export_repository(self.repo, self.output)
+                self.assertEqual(without_newline, (self.output / "note.md").read_text())
+
     def test_links_on_same_line_as_math(self) -> None:
         self.add("target.md", "# Target\n")
         self.add("note.md", "[[target]] $[S,C](X,Y)$ [[target]]\n")

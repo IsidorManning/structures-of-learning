@@ -83,13 +83,13 @@ class SynchronizeTests(unittest.TestCase):
         self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
 
     def test_existing_unconverted_math_is_refreshed_without_source_commits(self):
-        original = "# Math\n\nProse$$x^2$$after.\n"
+        original = "# Math\n\n$$\\begin{align}\nx &= y\n\\end{align}$$"
         source_head = self.edit("source", {"math.md": original})
-        self.edit("main", {"math.md": original}, "Old publication\n\nSource-Commit: " + source_head)
+        self.edit("main", {"math.md": original + "\n"}, "Old publication\n\nSource-Commit: " + source_head)
         source, main = synchronize(self.repo, "source", "main")
         self.assertEqual(source_head, source)
         self.assertEqual(original, self.content(source, "math.md"))
-        self.assertIn("```math\nx^2\n```", self.content(main, "math.md"))
+        self.assertIn("```math\n\\begin{align}\nx &= y\n\\end{align}\n```", self.content(main, "math.md"))
         self.accept(source, main)
         self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
 
