@@ -244,6 +244,3 @@ class SynchronizeTests(unittest.TestCase):
         self.assertEqual("# Private vault guide\n", self.content(source, "README.md"))
         self.assertEqual("# Public guide\n", self.content(main, "README.md"))
         self.assertIn("Public introduction.", self.content(main, "literature/README.md"))
-
-
-
