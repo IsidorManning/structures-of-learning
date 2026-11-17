@@ -301,6 +301,67 @@ def render_line_segments(
     return "".join(result), in_comment, math_delimiter
 
 
+def render_display_math(body: str) -> str:
+    """Publish display TeX as explicit math fences, preserving literal examples.
+
+    Run after link validation so added lines cannot change diagnostic locations.
+    Existing math fences make this operation idempotent.
+    """
+    tokens = re.compile(r"^[ \t]{0,3}(?:>[ \t]*)?(`{3,}|~{3,})[^\n]*|<!--|`+|\$\$|\$|\\\(|\\\[", re.MULTILINE)
+    output: list[str] = []
+    cursor = 0
+    while match := tokens.search(body, cursor):
+        start = match.start()
+        marker = match.group()
+        output.append(body[cursor:start])
+        end = match.end()
+        if escaped(body, start):
+            pass
+        elif match.group(1):
+            fence = match.group(1)
+            close = re.search(
+                r"^[ \t]{0,3}(?:>[ \t]*)?" + re.escape(fence[0])
+                + "{" + str(len(fence)) + r",}[ \t]*(?:\n|$)", body[end:], re.MULTILINE
+            )
+            end = end + close.end() if close else len(body)
+        elif marker == "<!--":
+            close = body.find("-->", end)
+            end = close + 3 if close >= 0 else len(body)
+        elif marker.startswith("`"):
+            close = re.search(r"(?<!`)" + re.escape(marker) + r"(?!`)", body[end:])
+            if close:
+                end += close.end()
+        else:
+            closing = {r"\(": r"\)", r"\[": r"\]"}.get(marker, marker)
+            line_end = body.find("\n", end)
+            search_body = body[:line_end] if marker == "$" and line_end >= 0 else body
+            close = math_end(search_body, closing, end)
+            if marker == "$" and (end == len(body) or body[end].isspace()):
+                close = -1
+            if close >= 0:
+                end = close + len(closing)
+                if marker in {"$$", r"\["}:
+                    line_start = body.rfind("\n", 0, start) + 1
+                    prefix_match = re.match(r"([ \t]*(?:>[ \t]*)*)(?:(?:[-+*]|\d+[.)])([ \t]+))?", body[line_start:start])
+                    prefix = prefix_match.group(1)
+                    if prefix_match.group(2):
+                        prefix += " " * (len(prefix_match.group()) - len(prefix))
+                    expression = body[match.end():close].strip()
+                    # Strip existing container indentation before applying it once.
+                    lines = expression.splitlines()
+                    lines = [line[len(prefix):] if prefix and line.startswith(prefix) else line for line in lines]
+                    fence = "`" * max(3, max((len(m.group()) + 1 for m in re.finditer(r"`+", expression)), default=3))
+                    output.append("\n\n" + prefix + fence + "math\n"
+                                  + "\n".join(prefix + line for line in lines)
+                                  + "\n" + prefix + fence + "\n\n" + prefix)
+                    cursor = end
+                    continue
+        output.append(body[start:end])
+        cursor = end
+    output.append(body[cursor:])
+    return "".join(output)
+
+
 def render_markdown(index: RepositoryIndex, path: PurePosixPath) -> tuple[str, list[Diagnostic]]:
     frontmatter = index.frontmatters[path]
     body = index.bodies[path]
@@ -371,7 +432,7 @@ def render_markdown(index: RepositoryIndex, path: PurePosixPath) -> tuple[str, l
         )
         output_lines.append(rendered_line)
 
-    rendered_body = "".join(output_lines)
+    rendered_body = render_display_math("".join(output_lines))
     rendered = clean_markdown(frontmatter + rendered_body)
     return rendered, diagnostics
 
@@ -457,4 +518,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

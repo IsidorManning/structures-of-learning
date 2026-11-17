@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from export_notes import ExportError, export_repository  # noqa: E402
+from export_notes import ExportError, export_repository, render_display_math  # noqa: E402
 from note_format import LEGACY_NOTICE
 
 
@@ -105,9 +105,7 @@ class ExportNotesTests(unittest.TestCase):
         self.add("target.md", "# Target\n")
         expressions = [
             r"$[\mathcal{S},\mathcal{C}](X_{1},X_{2}F)$",
-            "$$\\begin{align}\n[S,C](X,Y) + [[not-a-link]]\n\\end{align}$$",
             r"\([S,C](X,Y) + [[not-a-link]]\)",
-            "\\[\n[S,C](X,Y) + [[not-a-link]]\n\\]",
             r"$x + \$ + [S,C](X,Y)$",
             r"$`[S,C](X,Y)`$",
             "```math\n[S,C](X,Y)\n```",
@@ -122,6 +120,43 @@ class ExportNotesTests(unittest.TestCase):
                 self.add("note.md", expression + "\n[missing](missing.md)\n")
                 with self.assertRaisesRegex(ExportError, "Markdown target does not exist"):
                     export_repository(self.repo)
+
+    def test_display_math_is_fenced_without_changing_tex_or_source(self) -> None:
+        self.add("target.md", "# Target\n")
+        for expression in ["$$x^2$$", "$$\nx^2\n$$", r"\[x^2\]"]:
+            with self.subTest(expression=expression):
+                original = "Before " + expression + " after [[target]].\n"
+                self.add("note.md", original)
+                export_repository(self.repo, self.output)
+                rendered = (self.output / "note.md").read_text()
+                self.assertEqual("Before \n\n```math\nx^2\n```\n\n after [target](target.md).\n", rendered)
+                self.assertEqual(original, (self.repo / "note.md").read_text())
+                self.assertEqual(rendered, render_display_math(rendered))
+
+    def test_multiline_display_math_protects_link_shaped_tex(self) -> None:
+        expression = "\\begin{align}\n[S,C](X,Y) + [[not-a-link]] \\\\\n&= z\n\\end{align}"
+        self.add("note.md", "Prose\n$$" + expression + "$$\nFollowing.\n")
+        export_repository(self.repo, self.output)
+        rendered = (self.output / "note.md").read_text()
+        self.assertIn("```math\n" + expression + "\n```", rendered)
+        self.add("note.md", "$$" + expression + "$$\n[bad](missing.md)\n")
+        with self.assertRaisesRegex(ExportError, "Markdown target does not exist"):
+            export_repository(self.repo)
+
+    def test_math_examples_comments_inline_and_unclosed_delimiters_are_unchanged(self) -> None:
+        for body in ["`$$x$$`", "``$$x$$``", "<!-- $$x$$ -->", "$$unclosed",
+                     r"\$$literal", "$x^2$", r"\(x^2\)", "$`x^2`$",
+                     "````md\n```\n$$example$$\n````\n", "~~~md\n$$example$$\n~~~\n"]:
+            with self.subTest(body=body):
+                self.assertEqual(body, render_display_math(body))
+
+    def test_math_fences_keep_list_and_quote_continuations(self) -> None:
+        for before, prefix in [("- Claim ", "  "), ("1. Claim ", "   "), ("> Claim ", "> ")]:
+            with self.subTest(before=before):
+                rendered = render_display_math(before + "$$x$$ then $$y$$ done.\n")
+                self.assertIn(prefix + "```math\n" + prefix + "x\n" + prefix + "```", rendered)
+                self.assertIn(prefix + "```math\n" + prefix + "y\n" + prefix + "```", rendered)
+                self.assertEqual(rendered, render_display_math(rendered))
 
     def test_links_on_same_line_as_math(self) -> None:
         self.add("target.md", "# Target\n")
@@ -178,4 +213,3 @@ class ExportNotesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

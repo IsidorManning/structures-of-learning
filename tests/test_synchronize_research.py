@@ -73,6 +73,26 @@ class SynchronizeTests(unittest.TestCase):
         self.accept(source, main)
         self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
 
+    def test_display_math_publication_preserves_source_and_converges(self):
+        original = "# Math\n\nProse$$x^2$$after.\n"
+        self.edit("source", {"math.md": original})
+        source, main = synchronize(self.repo, "source", "main")
+        self.assertEqual(original, self.content(source, "math.md"))
+        self.assertIn("```math\nx^2\n```", self.content(main, "math.md"))
+        self.accept(source, main)
+        self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
+
+    def test_existing_unconverted_math_is_refreshed_without_source_commits(self):
+        original = "# Math\n\nProse$$x^2$$after.\n"
+        source_head = self.edit("source", {"math.md": original})
+        self.edit("main", {"math.md": original}, "Old publication\n\nSource-Commit: " + source_head)
+        source, main = synchronize(self.repo, "source", "main")
+        self.assertEqual(source_head, source)
+        self.assertEqual(original, self.content(source, "math.md"))
+        self.assertIn("```math\nx^2\n```", self.content(main, "math.md"))
+        self.accept(source, main)
+        self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
+
     def test_delete_modify_conflict_does_not_erase_research(self):
         self.edit("source", {"note.md": "# Note\n\nNew research claim.\n"})
         self.edit("main", {"note.md": None})
@@ -224,4 +244,3 @@ class SynchronizeTests(unittest.TestCase):
         self.assertEqual("# Private vault guide\n", self.content(source, "README.md"))
         self.assertEqual("# Public guide\n", self.content(main, "README.md"))
         self.assertIn("Public introduction.", self.content(main, "literature/README.md"))
-

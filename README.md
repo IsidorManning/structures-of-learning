@@ -115,6 +115,12 @@ pushes do not need to trigger a second workflow.
 
 ### Supported Obsidian links
 
+Display equations written as `$$…$$` or `\[…\]` are published as fenced
+`math` blocks so GitHub renders them even when they touch prose. Multiline TeX
+is retained. Inline `$…$` math, code examples, comments, and YAML frontmatter
+are preserved. Existing equations are converted on the next synchronization;
+the Obsidian source retains its original display delimiters.
+
 | Obsidian source | GitHub rendering |
 |---|---|
 | `[[note]]` | Link to the unique `note.md` in the repository |
@@ -147,4 +153,3 @@ excluded from content synchronization.
 The public root README and literature README are maintained on `main` as well.
 Their publication updates do not rewrite your Obsidian index files. The earlier
 manual literature index is preserved in `docs/literature-index-before-automation.md`.
-
