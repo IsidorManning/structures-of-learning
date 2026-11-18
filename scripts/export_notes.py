@@ -20,7 +20,7 @@ from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote, unquote, urlsplit
 
-from note_format import clean_markdown, START, END, server_owned
+from note_format import clean_markdown, START, END, server_owned, publication_excluded
 
 
 WIKILINK_RE = re.compile(r"(!?)\[\[([^\]\n]+)\]\]")
@@ -458,7 +458,7 @@ def validate_metadata(index: RepositoryIndex) -> list[Diagnostic]:
 def export_repository(source: Path, output: Path | None = None, *, build_index: bool = True,
                       check_metadata: bool = True, notes_only: bool = False) -> int:
     source = source.resolve()
-    paths = tracked_files(source)
+    paths = [path for path in tracked_files(source) if not publication_excluded(str(path))]
     if notes_only:
         paths = [path for path in paths if not server_owned(str(path))]
     index = RepositoryIndex(source, paths)
@@ -520,3 +520,4 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

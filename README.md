@@ -36,6 +36,9 @@ The vault remains unchanged on the local machine. Its branch is still named `mai
 6. The literature index is rebuilt from the combined project notes, and both snapshots are validated.
 7. Both branch heads are pushed atomically. A conflicting passage or a concurrent edit stops the update rather than overwriting work.
 
+Retired vault scaffolding in `_assets/` and `.obsidian/` is excluded from validation,
+rendering, and research synchronization, including when replaying historical commits.
+
 Only files returned by `git ls-files` are copied. Ignored and untracked vault files are never part of the rendered output.
 
 The public and source commit hashes differ because their Markdown trees differ.

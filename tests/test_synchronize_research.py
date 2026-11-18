@@ -52,6 +52,25 @@ class SynchronizeTests(unittest.TestCase):
         git(self.repo, "update-ref", "refs/heads/source", source)
         git(self.repo, "update-ref", "refs/heads/main", main)
 
+    def test_retired_vault_scaffolding_in_history_does_not_block_replay(self):
+        obsolete = {
+            "_assets/Rules.md": "[[Prerequisite Structure]]\n[[More General Structure]]\n",
+            "_assets/Templates/practice.md": "[[./scripts/<% tp.file.title %>.cpp]]\n",
+            "_assets/Templates/paper.md": "---\nrelations: '[[placeholder]]'\n---\n",
+            ".obsidian/example.md": "[[missing configuration target]]\n",
+        }
+        self.edit("source", obsolete, "Old vault scaffolding")
+        self.edit("source", {path: None for path in obsolete}, "Remove vault scaffolding")
+        self.edit("source", {"new.md": "See [[target]].\n"})
+        source, main = synchronize(self.repo, "source", "main")
+        self.assertIn("[target](target.md)", self.content(main, "new.md"))
+        for ref in (source, main):
+            paths = git(self.repo, "ls-tree", "-r", "--name-only", ref)
+            self.assertNotIn("_assets/", paths)
+            self.assertNotIn(".obsidian/", paths)
+        self.accept(source, main)
+        self.assertEqual((source, main), synchronize(self.repo, "source", "main"))
+
     def test_direct_main_and_source_edits_survive_roundtrip_without_loops(self):
         main_commit = self.edit("main", {"main-only.md": "# Main contribution\n"}, "Markdown contribution")
         self.edit("source", {"source-only.md": "# Source contribution\n\n[[target]]\n"})
@@ -244,3 +263,4 @@ class SynchronizeTests(unittest.TestCase):
         self.assertEqual("# Private vault guide\n", self.content(source, "README.md"))
         self.assertEqual("# Public guide\n", self.content(main, "README.md"))
         self.assertIn("Public introduction.", self.content(main, "literature/README.md"))
+

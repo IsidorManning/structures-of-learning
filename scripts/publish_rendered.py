@@ -16,7 +16,7 @@ import sys
 import tempfile
 
 from export_notes import ExportError, export_repository
-from note_format import clean_markdown, server_owned
+from note_format import clean_markdown, server_owned, publication_excluded
 
 SOURCE_TRAILER_RE = re.compile(r"^Source-Commit: ([0-9a-f]{40,64})$", re.MULTILINE)
 BOT = {"GIT_AUTHOR_NAME": "github-actions[bot]",
@@ -138,7 +138,7 @@ def tree_entries(repository: Path, ref: str) -> dict[str, tuple[str, str]]:
 def research_tree(repository: Path, ref: str) -> str:
     tree = normalized_tree(repository, ref)
     entries = tree_entries(repository, tree)
-    remove = [path for path in entries if server_owned(path)]
+    remove = [path for path in entries if server_owned(path) or publication_excluded(path)]
     scaffold = entries.get("literature/README.md")
     if scaffold and git(repository, "cat-file", "blob", scaffold[1]).strip() == "# Literature":
         remove.append("literature/README.md")
@@ -286,4 +286,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
 
