@@ -23,7 +23,7 @@ When is category theory useful in my research program? In what ways can a catego
 - Category theory in agentic systems
 - Category theory as studying compositional effects
 - Category theory as studying seemingly simple invariants. Makes the structure much clearer.
-- 
+- Abbott made some great points about this.
 
 ### An example in databases
 
