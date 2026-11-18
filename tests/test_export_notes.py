@@ -33,6 +33,17 @@ class ExportNotesTests(unittest.TestCase):
             destination.write_text(content, encoding="utf-8")
         subprocess.run(["git", "-C", str(self.repo), "add", "--", path], check=True)
 
+    def test_retired_scaffolding_is_excluded_but_research_links_are_checked(self):
+        self.add("_assets/Rules.md", "[[Missing placeholder]]\n")
+        self.add(".obsidian/template.md", "---\nrelation: '[[Missing]]'\n---\n")
+        self.add("note.md", "# Research\n")
+        export_repository(self.repo, self.output)
+        self.assertFalse((self.output / "_assets").exists())
+        self.assertFalse((self.output / ".obsidian").exists())
+        self.add("note.md", "[[Missing real target]]\n")
+        with self.assertRaises(ExportError):
+            export_repository(self.repo, self.output)
+
     def test_converts_relative_basename_heading_and_pdf_links(self) -> None:
         self.add("literature/paper.md", "# A Paper\n\n## Main Result\n")
         self.add("papers/draft.pdf", b"%PDF-example")
@@ -224,3 +235,4 @@ class ExportNotesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
