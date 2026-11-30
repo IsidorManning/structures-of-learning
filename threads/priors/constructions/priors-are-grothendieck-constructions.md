@@ -50,7 +50,7 @@ where $b^{\text{op}}:Y_{1}\rightarrow{}Y_{2} F$ denotes the morphism in the oppo
 
 Furthermore, $J$ is an isomorphism of categories, rather than merely bijections on objects and morphisms. We can verify this by showing that $J$ satisfies functoriality, and so we will retrieve the identity and composition of prior morphisms we defined. Take a second prior morphism $(G,c,d):\Pi_{2}\rightarrow{}\Pi_{3}$. The assignments defining $J$ can be verified to preserve identities and composition by the definitions of composition in the Grothendieck construction and in $\mathbf{Prior}(\mathcal C)$. Thus, $J$ is a functor:
 $$J\big((G,(c,d^{\mathrm{op}}))\circ (F,(a,b^{\mathrm{op}}))\big) = J(G,(c,d^{\mathrm{op}})) \circ J(F,(a,b^{\mathrm{op}})).$$
-We've found that they are bijective on objects and morphisms, with inverse obtained by restoring the product-category pairing. Hence  $J$ is an isomorphism of categories.
+We've found that they are bijective on objects and morphisms, with inverse obtained by restoring the product-category pairing. Hence $J$ is an isomorphism of categories.
 
 We technically only need $K$ to be oplax. 
 
@@ -96,7 +96,7 @@ Hence the assignment
 $$(\Pi,P)\longmapsto\mathcal R_\Pi(P)$$
 defines a presheaf
 $$\mathfrak{R}: (\operatorname{Prior}(\mathcal C)\times\mathcal C)^{\text{op}} \longrightarrow\mathbf{Set}$$
-Its category of elements has objects \((\Pi,P,\Phi)\), and arrows
+Its category of elements has objects $(\Pi,P,\Phi)$, and arrows
 $$(\Pi_1,Q,\Psi)\longrightarrow(\Pi_2,P,\Phi)$$
 given by pairs $(m,r)$ satisfying
 $$\Psi=r^*(T_m^P\Phi).$$
