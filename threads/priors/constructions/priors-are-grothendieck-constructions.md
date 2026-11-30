@@ -110,7 +110,7 @@ J\big((G,(c,d^{\mathrm{op}}))\circ (F,(a,b^{\mathrm{op}}))\big) = J(G,(c,d^{\mat
 ```
 
 
-We've found that they are bijective on objects and morphisms, with inverse obtained by restoring the product-category pairing. Hence  $J$ is an isomorphism of categories.
+We've found that they are bijective on objects and morphisms, with inverse obtained by restoring the product-category pairing. Hence $J$ is an isomorphism of categories.
 
 We technically only need $K$ to be oplax. 
 
@@ -216,7 +216,7 @@ defines a presheaf
 ```
 
 
-Its category of elements has objects \((\Pi,P,\Phi)\), and arrows
+Its category of elements has objects $(\Pi,P,\Phi)$, and arrows
 
 
 ```math
