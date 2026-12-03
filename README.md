@@ -1,82 +1,72 @@
-<!-- Generated from the Obsidian source on main. Do not edit this branch directly. -->
-
 # Structures of Learning
 
-A research map for developing abstractions and formal mathematics to understand systems that learn .
+A research map for developing mathematical abstractions to understand systems that learn.
 
-My motivation is to contribute to theoretical work that aims to _explain_ the behavior of learning systems through _useful_ mathematical abstractions. The goal is for these abstractions to become not only descriptive and prescriptive, but eventually _predictive_: to lead to falsifiable predictions that can either provide new insight into deep learning or force us to refine the abstractions themselves, bringing them into closer alignment with the phenomena they are meant to describe.
+My motivation is to contribute to theoretical work that aims to *explain* the behaviour of learning systems through *useful* mathematical abstractions. The goal is for these abstractions to become not only descriptive and prescriptive, but eventually *predictive*: to lead to falsifiable predictions that can either provide new insight into learning systems or force us to refine the mathematics itself, bringing it into closer alignment with the phenomena it is meant to describe.
 
-The repository develops this map through questions, mathematical constructions, literature notes, and experiments. It is intentionally a work in progress: questions may be incomplete and informal, conjectures and mathematics may be wrong, and the structure of the map itself will change as my understanding changes. I personally see this as a middle-ground between an informal idea and a complete paper.
+This repository documents the development of these investigations through questions, mathematical constructions, literature notes, reflections, and experiments. Rather than presenting a finished body of work, it attempts to capture the evolving structure of a research process, including the relationships between questions, ideas, and mathematical developments.
 
-# Literature & Resources
+It is intentionally a work in progress. Questions may be incomplete, mathematical arguments and conjectures may be incorrect, and the structure of the map itself will change as my understanding develops. I see it as occupying a space between informal ideas and more consolidated mathematical writing.
 
-See [`literature/README.md`](literature/README.md).
+For a broader presentation of my research interests and motivations, see my [personal website](https://isidormanning.com).
 
-# Reading the repository
+## Current research directions
 
-- [`main`](https://github.com/IsidorManning/structures-of-learning/tree/main) is the public, GitHub-friendly research map. It is generated automatically.
-- [`source`](https://github.com/IsidorManning/structures-of-learning/tree/source) is the Obsidian source. It intentionally contains relative Obsidian wikilinks. 
+Much of my current work concerns the relationship between structural mathematics and the architectures of learning systems. In particular, I am investigating categorical formulations of structural priors, in which priors themselves become objects of mathematical study, independently of the architectures that realize them.
 
-I write in Obsidian, so I do not edit the remote `main` branch directly. Instead, changes belong in the Obsidian source and are published automatically.
+An active direction is understanding how semantic structural constraints give rise to architectural information, including parameter-sharing schemes, computational dependencies, and constructions expressible in languages of architectural syntax.
 
-## Publication pipeline for Obsidian
+My broader interest is in understanding what relationships exist between mathematical structure, architectures, and learning behaviour, and whether such relationships can eventually inform a predictive science of learning systems.
 
-The vault remains unchanged on the local machine. Its branch is still named `main`, but repository-local Git configuration maps it to the remote `source` branch:
+## Selected entry points
 
-1. Write in Obsidian using `[[wikilinks]]`, aliases, headings, and embeds.
-2. Commit with an ordinary, meaningful message.
-3. Run plain `git push`. Local `main` is sent to remote `source`.
-4. GitHub Actions checks out the repository on a temporary runner.
-5. `scripts/export_notes.py` validates every tracked wikilink and creates a converted snapshot.
-6. `scripts/publish_rendered.py` commits that snapshot to remote `main`, preserving the source commit's author, authored date, subject, and body.
+The following provide possible starting points for exploring the research map. They represent different stages of development, from working manuscripts to exploratory questions and constructions.
 
-Only files returned by `git ls-files` are copied. Ignored and untracked vault files are never part of the rendered output.
+- [**A categorical formulation of structural priors**](field-notes/structural_priors_v0.pdf): An initial working manuscript developing a mathematical formulation of structural priors, their relationships, and their realizations.
+- [**Structural priors**](threads/priors/README.md): The broader investigation of the specification, comparison, composition, and realization of priors.
+- [**Architectural syntax and semantics**](threads/neural-architectures/questions/arch-syntax-semantics.md): An investigation of how mathematical constraints relate to the syntactic and computational structure of architectures.
+- **Concrete examples of structural priors**: Explorations of [cyclic equivariance](threads/priors/notes/cyclic-equivariance.md) and [causality](threads/priors/notes/causality-prior.md), and how these constraints induce different forms of architectural information.
+- [**Towards a science of learning systems**](threads/meta-philosophical/questions/scientific-theory-of-learning-systems.md): Broader questions concerning mathematical explanation and the scientific study of learning systems.
 
-The public and source commit hashes differ because their Markdown trees differ. Generated commits carry a `Source-Commit` trailer for synchronization, while retaining the human-written commit message. GitHub Actions appears as the committer; the original writer remains the author.
+## Organization of the research map
 
-### Configure an Obsidian checkout
+The repository is organized around several complementary aspects of the research process.
 
-Run this once in each local clone used as an Obsidian vault:
+### Threads
 
-```bash
-bash scripts/configure-obsidian-git.sh
-```
+[`threads/`](threads/) constitutes the central, conceptually organized research map. Each thread represents a research direction, containing questions, mathematical constructions, notes, and relations to other investigations.
 
-It configures only this repository:
+The intention is not necessarily to impose a hierarchy on the research, but to make the relationships between its various parts more explicit. Questions can lead to other questions, mathematical constructions can inform several threads, and connections can emerge between initially independent investigations.
 
-```text
-local main  --git push-->  origin/source
-local main  <--git pull--  origin/source
-origin/source  --GitHub Actions-->  origin/main
-```
+### Journal
 
-Afterward, the normal loop is unchanged:
+[`journal/`](journal/) provides a chronological perspective on the research. It contains reflections on progress, changes in understanding, emerging interests, difficulties, and decisions concerning what to investigate next.
 
-```bash
-git add .
-git commit -m "Connect geometric and logical priors"
-git push
-```
+While the threads organize research conceptually, the journal documents its development over time.
 
-Use argument-free `git push`. An explicit `git push origin main` bypasses the repository's mapping and targets the generated public branch.
+### Field notes
 
-### Supported Obsidian links
+[`field-notes/`](field-notes/) contains more consolidated mathematical writing, working manuscripts, and longer-form investigations. These are attempts to bring together developments from the research map into more coherent and self-contained mathematical expressions.
 
-| Obsidian source | GitHub rendering |
-|---|---|
-| `[[note]]` | Link to the unique `note.md` in the repository |
-| `[[../path/note]]` | Relative link to `../path/note.md` |
-| `[[note|label]]` | Markdown link with `label` as its text |
-| `[[note#Heading|label]]` | Link to the target's GitHub heading anchor |
-| `![[image.png|alt text]]` | Markdown image embed |
-| `[[paper.pdf|label]]` | Markdown link to the PDF |
+### Literature and related work
 
-Wikilinks in YAML frontmatter are rejected. Research relations belong in the visible `## Relations` section so they work in Obsidian and become readable on GitHub.
+[`literature/`](literature/) contains notes on papers, books, and other resources, with an emphasis on their relationships to questions within the research map.
 
-## Validation
+See the [literature index](literature/README.md) for an overview.
 
-Publication stops on missing or ambiguous targets, missing headings, links outside the repository, wikilinks in YAML, and duplicate `id` or `citekey` values. Run the same checks manually, without changing any files, with:
+[`related-work/`](related-work/) contains more extensive investigations of the relationships between the mathematical developments in this repository and existing theories, frameworks, and research directions.
 
-```bash
-python scripts/export_notes.py --source . --check
-```
+### Computational investigations
+
+Mathematical questions may also be explored through computational experiments, simulations, and implementations. These serve both as ways of developing intuition and, where possible, as means of testing mathematical claims against empirical observations.
+
+## Publication and maintenance
+
+The research map is primarily written and maintained in Obsidian, with an automated publication process for GitHub.
+
+- [`main`](https://github.com/IsidorManning/structures-of-learning/tree/main) contains the GitHub-friendly representation of the research map.
+- [`source`](https://github.com/IsidorManning/structures-of-learning/tree/source) contains the Obsidian source, including its original internal linking conventions.
+
+The publication infrastructure, supporting scripts, and tests are maintained alongside the research content.
+
+For further information, see the [publication documentation](docs/publication.md).
