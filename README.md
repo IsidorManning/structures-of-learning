@@ -1,158 +1,72 @@
 # Structures of Learning
 
-A research map for developing abstractions and formal mathematics to understand systems that learn .
+A research map for developing mathematical abstractions to understand systems that learn.
 
-My motivation is to contribute to theoretical work that aims to _explain_ the behavior of learning systems through _useful_ mathematical abstractions. The goal is for these abstractions to become not only descriptive and prescriptive, but eventually _predictive_: to lead to falsifiable predictions that can either provide new insight into deep learning or force us to refine the abstractions themselves, bringing them into closer alignment with the phenomena they are meant to describe.
+My motivation is to contribute to theoretical work that aims to *explain* the behaviour of learning systems through *useful* mathematical abstractions. The goal is for these abstractions to become not only descriptive and prescriptive, but eventually *predictive*: to lead to falsifiable predictions that can either provide new insight into learning systems or force us to refine the mathematics itself, bringing it into closer alignment with the phenomena it is meant to describe.
 
-The repository develops this map through questions, mathematical constructions, literature notes, and experiments. It is intentionally a work in progress: questions may be incomplete and informal, conjectures and mathematics may be wrong, and the structure of the map itself will change as my understanding changes. I personally see this as a middle-ground between an informal idea and a complete paper.
+This repository documents the development of these investigations through questions, mathematical constructions, literature notes, reflections, and experiments. Rather than presenting a finished body of work, it attempts to capture the evolving structure of a research process, including the relationships between questions, ideas, and mathematical developments.
 
-# Literature & Resources
+It is intentionally a work in progress. Questions may be incomplete, mathematical arguments and conjectures may be incorrect, and the structure of the map itself will change as my understanding develops. I see it as occupying a space between informal ideas and more consolidated mathematical writing.
 
-See [`literature/README.md`](literature/README.md).
+For a broader presentation of my research interests and motivations, see my [personal website](https://isidormanning.com).
 
-To copy a paper's bibliographic metadata from personal Obsidian notes into a
-project relevance note, see the [literature import setup](https://github.com/IsidorManning/structures-of-learning/blob/main/docs/literature-workflow.md).
-GitHub publication generates a literature index grouped by topic and subtopic.
+## Current research directions
 
-# Reading the repository
+Much of my current work concerns the relationship between structural mathematics and the architectures of learning systems. In particular, I am investigating categorical formulations of structural priors, in which priors themselves become objects of mathematical study, independently of the architectures that realize them.
 
-- [`main`](https://github.com/IsidorManning/structures-of-learning/tree/main) is the public, GitHub-friendly research map. Edit ordinary Markdown and code here directly.
-- [`source`](https://github.com/IsidorManning/structures-of-learning/tree/source) is the Obsidian source. It intentionally contains relative Obsidian wikilinks. 
+An active direction is understanding how semantic structural constraints give rise to architectural information, including parameter-sharing schemes, computational dependencies, and constructions expressible in languages of architectural syntax.
 
-Obsidian edits go through `source` so wikilinks can be converted. Ordinary
-Markdown and code edits can go directly to `main`. GitHub Actions reconciles
-both directions, preserving existing wikilinks in `source` where changes merge
-cleanly. New Markdown links from `main` remain Markdown links in Obsidian.
+My broader interest is in understanding what relationships exist between mathematical structure, architectures, and learning behaviour, and whether such relationships can eventually inform a predictive science of learning systems.
 
-## Publication pipeline for Obsidian
+## Selected entry points
 
-The vault remains unchanged on the local machine. Its branch is still named `main`, but repository-local Git configuration maps it to the remote `source` branch:
+The following provide possible starting points for exploring the research map. They represent different stages of development, from working manuscripts to exploratory questions and constructions.
 
-1. Write in Obsidian using `[[wikilinks]]`, aliases, headings, and embeds.
-2. Commit with an ordinary, meaningful message.
-3. Run plain `git push`. Local `main` is sent to remote `source`.
-4. GitHub Actions fetches the latest `source` and `main` on a temporary runner.
-5. Direct edits on `main` are merged back into `source`; source changes are rendered and merged into `main`.
-6. The literature index is rebuilt from the combined project notes, and both snapshots are validated.
-7. Both branch heads are pushed atomically. A conflicting passage or a concurrent edit stops the update rather than overwriting work.
+- [**A categorical formulation of structural priors**](field-notes/structural_priors_v0.pdf): An initial working manuscript developing a mathematical formulation of structural priors, their relationships, and their realizations.
+- [**Structural priors**](threads/priors/README.md): The broader investigation of the specification, comparison, composition, and realization of priors.
+- [**Architectural syntax and semantics**](threads/neural-architectures/questions/arch-syntax-semantics.md): An investigation of how mathematical constraints relate to the syntactic and computational structure of architectures.
+- **Concrete examples of structural priors**: Explorations of [cyclic equivariance](threads/priors/notes/cyclic-equivariance.md) and [causality](threads/priors/notes/causality-prior.md), and how these constraints induce different forms of architectural information.
+- [**Towards a science of learning systems**](threads/meta-philosophical/questions/scientific-theory-of-learning-systems.md): Broader questions concerning mathematical explanation and the scientific study of learning systems.
 
-Retired vault scaffolding in `_assets/` and `.obsidian/` is excluded from validation,
-rendering, and research synchronization, including when replaying historical commits.
+## Organization of the research map
 
-Only files returned by `git ls-files` are copied. Ignored and untracked vault files are never part of the rendered output.
+The repository is organized around several complementary aspects of the research process.
 
-The public and source commit hashes differ because their Markdown trees differ.
-Publication commits carry a `Source-Commit` trailer; mirrored main commits carry
-a `Public-Commit` trailer. Replayed commits retain the writer's author, authored
-date, subject, and body. GitHub Actions is the committer. Cleanup and index-only
-maintenance commits use the bot as author.
+### Threads
 
-### Configure an Obsidian checkout
+[`threads/`](threads/) constitutes the central, conceptually organized research map. Each thread represents a research direction, containing questions, mathematical constructions, notes, and relations to other investigations.
 
-Run this once in each local clone used as an Obsidian vault:
+The intention is not necessarily to impose a hierarchy on the research, but to make the relationships between its various parts more explicit. Questions can lead to other questions, mathematical constructions can inform several threads, and connections can emerge between initially independent investigations.
 
-```bash
-bash scripts/configure-obsidian-git.sh
-```
+### Journal
 
-It configures only this repository:
+[`journal/`](journal/) provides a chronological perspective on the research. It contains reflections on progress, changes in understanding, emerging interests, difficulties, and decisions concerning what to investigate next.
 
-```text
-local main  --git push-->  origin/source
-local main  <--git pull--  origin/source
-origin/source  <--GitHub Actions-->  origin/main
-```
+While the threads organize research conceptually, the journal documents its development over time.
 
-Afterward, the normal loop is unchanged:
+### Field notes
 
-```bash
-git add .
-git commit -m "Connect geometric and logical priors"
-git push
-```
+[`field-notes/`](field-notes/) contains more consolidated mathematical writing, working manuscripts, and longer-form investigations. These are attempts to bring together developments from the research map into more coherent and self-contained mathematical expressions.
 
-Use argument-free `git push` in this Obsidian checkout. An explicit
-`git push origin main` bypasses its mapping and sends unconverted Obsidian files
-to the public branch. To work directly on `main`, use GitHub's editor or a
-separate normal checkout tracking `origin/main`.
+### Literature and related work
 
-After synchronization, pull before starting your next edit or push. Source can
-now receive automated commits containing direct main edits. If you already have
-local commits, merge the incoming source history without rewriting published
-history, resolve any local conflict, then push normally.
+[`literature/`](literature/) contains notes on papers, books, and other resources, with an emphasis on their relationships to questions within the research map.
 
-### Literature index
+See the [literature index](literature/README.md) for an overview.
 
-Edit each paper's `topic` and optional `subtopic` properties to organize the
-literature README. Only the region between the `literature-index:start` and
-`literature-index:end` comments is generated. The surrounding introduction and
-any historical manual index stay editable. Notes without topics appear under
-Uncategorized. The generated region is excluded from branch merges and rebuilt
-from the final combined collection on `main`.
+[`related-work/`](related-work/) contains more extensive investigations of the relationships between the mathematical developments in this repository and existing theories, frameworks, and research directions.
 
-### Preview and conflict recovery
+### Computational investigations
 
-With the Python dependencies installed, preview synchronization without moving
-any local or remote branch refs:
+Mathematical questions may also be explored through computational experiments, simulations, and implementations. These serve both as ways of developing intuition and, where possible, as means of testing mathematical claims against empirical observations.
 
-```bash
-git fetch origin main source
-python scripts/synchronize_research.py
-```
+## Publication and maintenance
 
-The command creates temporary worktrees and Git objects; it never checks out,
-resets, stages, or commits files in your active vault. Git 2.38 or newer is
-required for three-way tree merging. Add `--push` only when you intend to publish
-the prepared result to both remote branches.
+The research map is primarily written and maintained in Obsidian, with an automated publication process for GitHub.
 
-If synchronization fails, open the failed Actions run. Its summary and
-`research-sync-report` artifact identify conflicting paths and the incoming
-commit. Reconcile the conflicting edits on the appropriate editing branch and
-push again. Do not merge the whole rendered branch into the Obsidian branch or
-force-push to clear a conflict. A concurrency rejection needs a fresh run against
-the latest heads; the workflow can be rerun manually.
+- [`main`](https://github.com/IsidorManning/structures-of-learning/tree/main) contains the GitHub-friendly representation of the research map.
+- [`source`](https://github.com/IsidorManning/structures-of-learning/tree/source) contains the Obsidian source, including its original internal linking conventions.
 
-Pull requests run validation only. Pushes to either branch and manual runs
-perform synchronization. All validation happens before the atomic push; bot
-pushes do not need to trigger a second workflow.
+The publication infrastructure, supporting scripts, and tests are maintained alongside the research content.
 
-### Supported Obsidian links
-
-Display equations written as `$$…$$` or `\[…\]` are published as fenced
-`math` blocks so GitHub renders them even when they touch prose. Multiline TeX
-is retained. Inline `$…$` math, code examples, comments, and YAML frontmatter
-are preserved. Existing equations are converted on the next synchronization;
-the Obsidian source retains its original display delimiters.
-
-| Obsidian source | GitHub rendering |
-|---|---|
-| `[[note]]` | Link to the unique `note.md` in the repository |
-| `[[../path/note]]` | Relative link to `../path/note.md` |
-| `[[note|label]]` | Markdown link with `label` as its text |
-| `[[note#Heading|label]]` | Link to the target's GitHub heading anchor |
-| `![[image.png|alt text]]` | Markdown image embed |
-| `[[paper.pdf|label]]` | Markdown link to the PDF |
-
-Wikilinks in YAML frontmatter are rejected. Research relations belong in the visible `## Relations` section so they work in Obsidian and become readable on GitHub.
-
-## Validation
-
-Publication stops on missing or ambiguous targets, missing headings, links outside the repository, wikilinks in YAML, and duplicate `id` or `citekey` values. Run the same checks manually, without changing any files, with:
-
-```bash
-python scripts/export_notes.py --source . --check
-```
-
-Both wikilinks and ordinary inline Markdown links to local files and headings
-are checked. External web links are left intact. Final source and public
-snapshots must pass all checks; repaired duplicate metadata in intermediate
-historical commits does not block replay.
-
-Automation code and tests are maintained on GitHub's main branch. The source
-branch needs only the hidden workflow dispatcher; it does not need local
-dependencies or build scripts to publish notes. Infrastructure paths are
-excluded from content synchronization.
-
-The public root README and literature README are maintained on `main` as well.
-Their publication updates do not rewrite your Obsidian index files. The earlier
-manual literature index is preserved in `docs/literature-index-before-automation.md`.
+For further information, see the [publication documentation](docs/publication.md).
