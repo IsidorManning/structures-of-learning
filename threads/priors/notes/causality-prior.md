@@ -42,7 +42,7 @@ Consequently, in a Cartesian base category, we have a canonical bijection
 $$\mathcal{R}_{\Pi_{\text{causal}}}(P)\cong{}\prod_{i\geq1}\mathcal{C}(P\times A^{i},B),$$
 also natural in $P$.  For fixed $n$, an unrestricted architecture potentially allows every output $y_{i}$ to depend on every input $x_{j}$. The proposition tells us that respecting $\Pi_{\text{causal}}$ requires every output to be independent of all input positions $j>i$. 
 
-So far it is still rather *semantic* in the sense described. Let's consider what enforcing this prior actually tells us about the architectural syntax, using $\mathbf{Para}(\mathbf{Arch})=\mathbf{Para}([\mathbf{\mathbf{Smooth}};\mathcal{A}])$. First, let $A_{n}=[n]\times[n]$ be a 2D array in $\mathcal{A}$ and define a *coordinate dependency* relation on morphisms $f_{n}:P\times A^{n}\rightarrow{}B^{n}$ in $\mathbf{Fam}_{\mathcal{C}}$ , $\text{Dep}(f)\subseteq{}A_{n}$, given by:
+So far it is still rather *semantic* in the sense described. Let's consider what enforcing this prior actually tells us about the architectural syntax, using $\mathbf{Para}(\mathbf{Arch})=\mathbf{Para}([\mathbf{\mathbf{Smooth}};\mathcal{A}])$. First, let $A_{n}=[n]\times[n]$ be a 2D array in $\mathcal{A}$ and define a *coordinate dependency* relation on morphisms $f_{n}:P\times A^{n}\rightarrow{}B^{n}$ in $\mathbf{Fam}_{\mathcal{C}}$, $\text{Dep}(f)\subseteq{}A_{n}$, given by:
 $$(i,j)\in{}\text{Dep}(f)\iff \exists{}p\in{}P.x,x'\in{}A^{n}:x_{k}=x_{k}'.\forall{}k\neq j.f(p,x)_{i}\neq f(p,x')_{i}.$$
 For example, consider $f:\mathbb R^3\rightarrow{}\mathbb R^3$ given by
 $$f(x_1,x_2,x_3)= \begin{pmatrix} x_1\\ x_1+x_2\\ x_2 \end{pmatrix}.$$
