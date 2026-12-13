@@ -132,7 +132,7 @@ Consequently, in a Cartesian base category, we have a canonical bijection
 
 also natural in $P$.  For fixed $n$, an unrestricted architecture potentially allows every output $y_{i}$ to depend on every input $x_{j}$. The proposition tells us that respecting $\Pi_{\text{causal}}$ requires every output to be independent of all input positions $j>i$. 
 
-So far it is still rather *semantic* in the sense described. Let's consider what enforcing this prior actually tells us about the architectural syntax, using $\mathbf{Para}(\mathbf{Arch})=\mathbf{Para}([\mathbf{\mathbf{Smooth}};\mathcal{A}])$. First, let $A_{n}=[n]\times[n]$ be a 2D array in $\mathcal{A}$ and define a *coordinate dependency* relation on morphisms $f_{n}:P\times A^{n}\rightarrow{}B^{n}$ in $\mathbf{Fam}_{\mathcal{C}}$ , $\text{Dep}(f)\subseteq{}A_{n}$, given by:
+So far it is still rather *semantic* in the sense described. Let's consider what enforcing this prior actually tells us about the architectural syntax, using $\mathbf{Para}(\mathbf{Arch})=\mathbf{Para}([\mathbf{\mathbf{Smooth}};\mathcal{A}])$. First, let $A_{n}=[n]\times[n]$ be a 2D array in $\mathcal{A}$ and define a *coordinate dependency* relation on morphisms $f_{n}:P\times A^{n}\rightarrow{}B^{n}$ in $\mathbf{Fam}_{\mathcal{C}}$, $\text{Dep}(f)\subseteq{}A_{n}$, given by:
 
 
 ```math
